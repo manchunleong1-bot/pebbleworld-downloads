@@ -1,19 +1,20 @@
 {
-  "version": "0.17.0",
+  "version": "0.17.1",
   "notes": [
-    "Nugget the duck can sit on your shoulder and throw its bow tie at monsters. Pick it under Change my look, Shoulder.",
-    "An update button on the main menu. New versions now download by themselves."
+    "On a phone, much less is in the way: Quests and Spells fold into small buttons, and nothing overlaps",
+    "Hide clears the screen, for playing on a TV",
+    "With a controller, the buttons on the screen go away by themselves"
   ],
   "windows": {
-    "file": "0.17.0/Pebblewild-0.17.0.asar",
-    "size": 2221717,
-    "sha256": "70bd4a9e0b78ec7fb0ffb6801e0d720e0d7b189712e96ad5db297030ea5ddba6",
+    "file": "0.17.1/Pebblewild-0.17.1.asar",
+    "size": 2227416,
+    "sha256": "ae9fc6878ec8f48537fcb9091003079f5112abdde54f3a351f06f853f894eb95",
     "shell": 1
   },
   "android": {
-    "file": "0.17.0/Pebblewild-0.17.0.apk",
-    "size": 4621980,
-    "sha256": "dd0ed66ae4bb86494594e00433e21a3f8bc6893479fa270eeb9e1ed798cfc008"
+    "file": "0.17.1/Pebblewild-0.17.1.apk",
+    "size": 4624072,
+    "sha256": "cf80f7a348b6fca05987eeff2f731828790da9572631bdd831a7598bbc1c958a"
   },
   "setup": {
     "file": "0.17.0/Pebblewild-Setup-0.17.0.exe",
