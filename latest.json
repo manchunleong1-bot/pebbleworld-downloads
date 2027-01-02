@@ -1,20 +1,21 @@
 {
-  "version": "0.17.1",
+  "version": "0.18.0",
   "notes": [
-    "On a phone, much less is in the way: Quests and Spells fold into small buttons, and nothing overlaps",
-    "Hide clears the screen, for playing on a TV",
-    "With a controller, the buttons on the screen go away by themselves"
+    "Monsters hunt: they circle, pounce, dodge and call each other. New level: Nightmare",
+    "Plush Suit: your plushies become your helmet, armour, mallet and wings (N, D-pad down, or Suit)",
+    "Meet the Hooliwumps, a gang of fluffy pranksters, and their Baron",
+    "To play together, everybody needs this version"
   ],
   "windows": {
-    "file": "0.17.1/Pebblewild-0.17.1.asar",
-    "size": 2227416,
-    "sha256": "ae9fc6878ec8f48537fcb9091003079f5112abdde54f3a351f06f853f894eb95",
+    "file": "0.18.0/Pebblewild-0.18.0.asar",
+    "size": 2296332,
+    "sha256": "adb9943af4f7ad72a25f351d3f43d4bf3d63fbe46315fe9e1b51f588670607b1",
     "shell": 1
   },
   "android": {
-    "file": "0.17.1/Pebblewild-0.17.1.apk",
-    "size": 4624072,
-    "sha256": "cf80f7a348b6fca05987eeff2f731828790da9572631bdd831a7598bbc1c958a"
+    "file": "0.18.0/Pebblewild-0.18.0.apk",
+    "size": 4640020,
+    "sha256": "8beae1af4bddf97e0ffeea6101db3e5e2755477598f7d67bd68287883952de52"
   },
   "setup": {
     "file": "0.17.0/Pebblewild-Setup-0.17.0.exe",
